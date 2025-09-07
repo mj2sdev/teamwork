@@ -1,0 +1,73 @@
+HELP.md
+
+### General ###
+.DS_Store
+*.local
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### VS Code ###
+.vscode/
+!.vscode/extensions.json
+
+### Kotlin ###
+.kotlin
+
+### Build & Dependencies ###
+# Spring Boot / Gradle
+.gradle
+build/
+out/
+
+# Node / Vue
+node_modules
+dist
+dist-ssr
+
+# Gradle Wrapper (but keep the jar)
+!gradle/wrapper/gradle-wrapper.jar
+
+# Allow nested build/bin/out directories in src
+!**/src/main/**/build/
+!**/src/test/**/build/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Logs ###
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+/cypress/videos/
+/cypress/screenshots/
+
+### Test & Coverage ###
+coverage
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*.tsbuildinfo
+
+### Deprecated from original file (already covered or not needed) ###
+# .apt_generated - Deprecated in modern STS/Eclipse
+# .classpath - Covered by IDE specific ignores
+# .project - Covered by IDE specific ignores
+# .settings - Covered by IDE specific ignores
+# .factorypath - Deprecated in modern STS/Eclipse
+# .springBeans - Deprecated in modern STS/Eclipse
+# .sts4-cache - Covered by IDE specific ignores
+# bin/ - Covered by build/ and out/
+# NetBeans section - Assuming not used based on other files
+# .vscode/* - Covered by .vscode/

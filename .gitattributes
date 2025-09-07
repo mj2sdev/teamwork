@@ -1,0 +1,13 @@
+# 모든 파일에 대해 기본적으로 Git이 텍스트/바이너리를 자동 감지하고, 줄 끝은 LF로 통일합니다.
+# 이 규칙이 가장 아래에 있어 다른 규칙에 해당하지 않는 모든 파일에 적용됩니다.
+* text=auto eol=lf
+
+# 셸 스크립트와 배치 파일의 줄 끝을 각 OS에 맞게 지정합니다.
+/gradlew text eol=lf
+*.bat text eol=crlf
+
+# 일반적인 텍스트 기반 소스 코드 파일들은 LF 줄 끝을 사용하도록 명시합니다.
+*.{js,ts,vue,css,scss,html,json,md,xml,yml,yaml,properties} text eol=lf
+
+# 바이너리 파일들은 Git이 내용을 변경하지 않도록 지정합니다.
+*.{jar,png,jpg,jpeg,gif,ico,svg,eot,ttf,woff,woff2} binary
